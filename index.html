@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rentogether – Explore rent support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">rentogether</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#" class="active">Find support</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#about">About the project</a>
+      </nav>
+      <span class="badge">A student project</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">Rent support, without the runaround</p>
+        <h1>Explore rent support</h1>
+        <p class="hero-text">When rent feels out of reach, you don’t have to navigate it alone.<br>Find support for your rent, your rights, and your next step.</p>
+      </div>
+      <p class="resource-count"><span id="resource-count">3</span> example resources</p>
+    </div>
+  </section>
+
+  <main class="container main">
+    <h2 class="section-title">Find the right support for you</h2>
+
+    <div class="layout">
+      <aside class="filters" aria-label="Filters">
+        <h3 class="filters-title">Narrow your search</h3>
+
+        <p class="filter-label">Type of support</p>
+        <div class="type-list" id="type-list">
+          <button class="type-btn active" data-type="all">All support <span class="count" data-count="all">3</span></button>
+          <button class="type-btn" data-type="Help paying rent">Help paying rent <span class="count" data-count="Help paying rent">1</span></button>
+          <button class="type-btn" data-type="Tenant rights">Tenant rights <span class="count" data-count="Tenant rights">1</span></button>
+          <button class="type-btn" data-type="Housing advice">Housing advice <span class="count" data-count="Housing advice">1</span></button>
+        </div>
+
+        <p class="filter-label">Access options</p>
+        <label class="check"><input type="checkbox" id="opt-online"> Online support</label>
+        <label class="check"><input type="checkbox" id="opt-inperson"> In-person support</label>
+
+        <p class="filter-label">London borough</p>
+        <div class="select-wrap">
+          <select id="borough" aria-label="London borough">
+            <option value="all">All boroughs</option>
+            <option>Southwark</option>
+            <option>Camden</option>
+            <option>Lambeth</option>
+          </select>
+        </div>
+
+        <div class="help-box">
+          <strong>Not sure where to start?</strong>
+          <p>Housing advice can help you understand your options.</p>
+        </div>
+      </aside>
+
+      <section class="results" aria-live="polite">
+        <div class="demo-banner"><strong>Demo directory</strong><span>Sample listings only — not verified services.</span></div>
+
+        <article class="card" data-type="Help paying rent" data-borough="Southwark" data-online="true" data-inperson="false">
+          <div class="card-tags">
+            <span class="num">01</span>
+            <span class="tag">Help paying rent</span>
+            <span class="tag">Southwark</span>
+            <span class="sample">Sample listing</span>
+          </div>
+          <h3>Southwark rent support</h3>
+          <p class="desc">Explore possible help with rent arrears or a short-term gap in payments.</p>
+          <p class="who">Who this may help: Southwark tenants behind on rent or worried about their next payment.</p>
+          <a href="resource.html?id=southwark" class="view">View resource <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card" data-type="Tenant rights" data-borough="Camden" data-online="true" data-inperson="true">
+          <div class="card-tags">
+            <span class="num">02</span>
+            <span class="tag">Tenant rights</span>
+            <span class="tag">Camden</span>
+            <span class="sample">Sample listing</span>
+          </div>
+          <h3>Tenant advice &amp; legal support</h3>
+          <p class="desc">Understand your rights if you’re behind on rent or facing eviction.</p>
+          <p class="who">Who this may help: Camden tenants with rent problems, an eviction notice or questions about their rights.</p>
+          <a href="resource.html?id=camden" class="view">View resource <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card" data-type="Housing advice" data-borough="Lambeth" data-online="false" data-inperson="true">
+          <div class="card-tags">
+            <span class="num">03</span>
+            <span class="tag">Housing advice</span>
+            <span class="tag">Lambeth</span>
+            <span class="sample">Sample listing</span>
+          </div>
+          <h3>Housing support &amp; guidance</h3>
+          <p class="desc">Talk through your housing situation and explore your next steps.</p>
+          <p class="who">Who this may help: Lambeth residents unsure how to stay in their home or find housing advice.</p>
+          <a href="resource.html?id=lambeth" class="view">View resource <span aria-hidden="true">→</span></a>
+        </article>
+
+        <p class="empty" id="empty" hidden>No example resources match those filters. Try clearing one.</p>
+      </section>
+    </div>
+  </main>
+
+  <section class="steps" id="how-it-works">
+    <div class="container">
+      <div class="steps-head">
+        <h2>One step at a time.</h2>
+        <p>A simple guide to finding support.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step"><span class="step-num">01</span><div><h4>Find your options</h4><p>Choose your borough and the type of help you need.</p></div></div>
+        <div class="step"><span class="step-num">02</span><div><h4>Check the details</h4><p>Ask about eligibility, availability and documents.</p></div></div>
+        <div class="step"><span class="step-num">03</span><div><h4>Reach out for support</h4><p>Contact the service directly and ask what happens next.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer-top">
+        <span class="logo">rentogether</span>
+        <nav class="footer-links">
+          <a href="#">About this project</a>
+          <a href="#">Suggest a resource</a>
+        </nav>
+      </div>
+      <p class="disclaimer">A school-project concept. Listings are illustrative, not verified. This directory does not provide financial or legal advice.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
